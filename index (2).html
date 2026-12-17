@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dossiê de Formação — Biblioteca e Plano de Leitura</title>
+<meta name="description" content="Plano de leitura em seis meses, biblioteca e fichas de estudo. Compreender antes de opinar. Questionar antes de concordar. Estudar para transformar.">
+<style>
+:root{
+  --black:#111111; --black2:#1b1b1b; --yellow:#f5c518; --yellow2:#ffd84d;
+  --white:#ffffff; --gray:#a3a3a3; --gray-dark:#2a2a2a; --line:#333333;
+  --bg:#111111; --panel:#1b1b1b; --panel2:#222222; --text:#f5f5f5; --muted:#b8b8b8;
+  --danger:#ff7a6b; --ok:#9be15d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+a{color:var(--yellow);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
+h1,h2,h3,h4{font-family:Arial,Helvetica,sans-serif;line-height:1.2;margin:0 0 .5em}
+p{margin:0 0 1em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:3px solid var(--yellow);background:var(--black);position:sticky;top:0;z-index:20}
+.header-in{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:14px 0}
+.brand{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:1.15rem;color:var(--white)}
+.brand span{color:var(--yellow)}
+nav.main{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+nav.main a{color:var(--text);font-family:Arial,Helvetica,sans-serif;font-size:.92rem;padding:8px 12px;border:1px solid transparent}
+nav.main a:hover{border-color:var(--yellow);text-decoration:none}
+nav.main a.active{background:var(--yellow);color:var(--black);font-weight:700}
+.userbox{display:flex;align-items:center;gap:10px;font-family:Arial,Helvetica,sans-serif;font-size:.88rem;color:var(--muted);flex-wrap:wrap}
+.hero{padding:44px 0 30px;border-bottom:1px solid var(--line)}
+.kicker{font-family:Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--yellow);font-weight:700}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;margin:.15em 0}
+.objective{max-width:760px;margin-top:22px;border-left:4px solid var(--yellow);padding:4px 0 4px 18px}
+.objective p{margin:0 0 10px;font-size:1.02rem}
+.objective strong{color:var(--yellow)}
+.motto{font-style:italic;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--yellow2);max-width:760px}
+main{padding:30px 0 60px;min-height:55vh}
+.grid{display:grid;gap:18px}
+.grid.books{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.grid.stats{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.grid.months{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--yellow);padding:20px}
+.card.plain{border-top:1px solid var(--line)}
+.stat-num{font-family:Arial,Helvetica,sans-serif;font-size:2.2rem;font-weight:900;color:var(--yellow)}
+.stat-label{font-family:Arial,Helvetica,sans-serif;color:var(--muted);font-size:.9rem}
+.bar{height:10px;background:var(--gray-dark);border:1px solid var(--line);overflow:hidden;margin:8px 0}
+.bar>i{display:block;height:100%;background:var(--yellow)}
+.btn{display:inline-block;background:var(--yellow);color:var(--black);border:1px solid var(--yellow);font-weight:700;padding:10px 18px;cursor:pointer;font-size:.95rem}
+.btn:hover{background:var(--yellow2);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--yellow)}
+.btn.ghost:hover{background:var(--gray-dark)}
+.btn.danger{background:transparent;color:var(--danger);border-color:var(--danger)}
+.btn.small{padding:6px 12px;font-size:.88rem}
+.btn:disabled{opacity:.55;cursor:wait}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.spacer{flex:1}
+.muted{color:var(--muted)} .small{font-size:.9rem}
+.badge{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:.78rem;font-weight:700;padding:3px 9px;border:1px solid var(--yellow);color:var(--yellow);text-transform:uppercase;letter-spacing:.06em}
+.badge.done{background:var(--yellow);color:var(--black)}
+.badge.gray{border-color:var(--gray);color:var(--gray)}
+.book-card{display:flex;flex-direction:column;gap:10px}
+.cover{aspect-ratio:2/3;background:var(--black2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover-fallback{text-align:center;padding:22px 16px;border:2px solid var(--yellow);margin:14px;width:calc(100% - 28px);height:calc(100% - 28px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.cover-fallback .t{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:1.15rem;color:var(--white)}
+.cover-fallback .a{color:var(--yellow);font-style:italic}
+.book-title{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:1.05rem;color:var(--white)}
+.book-author{color:var(--muted);font-style:italic}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 20px}
+.filters .field{min-width:200px;flex:1}
+label{font-family:Arial,Helvetica,sans-serif;font-size:.9rem;font-weight:700;display:block;margin:0 0 6px}
+input[type=text],input[type=email],input[type=password],input[type=number],input[type=date],input[type=url],select,textarea{width:100%;background:var(--black);color:var(--text);border:1px solid var(--line);padding:11px 12px;font-size:1rem}
+textarea{min-height:120px;resize:vertical;line-height:1.55}
+textarea.big{min-height:170px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--yellow);border-color:var(--yellow)}
+.field{margin:0 0 16px}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.notice{border:1px solid var(--yellow);background:#241f08;padding:18px 20px;margin:0 0 22px}
+.error{border:1px solid var(--danger);background:#2a130f;color:#ffd9d3;padding:14px 18px;margin:0 0 18px;font-family:Arial,Helvetica,sans-serif}
+.success{border:1px solid var(--ok);background:#16240d;color:#dff3c8;padding:14px 18px;margin:0 0 18px;font-family:Arial,Helvetica,sans-serif}
+.auth-box{max-width:480px;margin:0 auto}
+.tabs{display:flex;gap:8px;margin:0 0 20px;flex-wrap:wrap}
+.tabs button{background:transparent;color:var(--text);border:1px solid var(--line);padding:9px 16px;cursor:pointer;font-weight:700}
+.tabs button.active{background:var(--yellow);color:var(--black);border-color:var(--yellow)}
+.book-layout{display:grid;grid-template-columns:280px 1fr;gap:30px;align-items:start}
+@media(max-width:760px){.book-layout{grid-template-columns:1fr}.cover{max-width:280px}}
+ul.themes{margin:0 0 1em;padding-left:20px}
+.session{border:1px solid var(--line);background:var(--panel2);padding:20px;margin:0 0 18px}
+.session summary{cursor:pointer;font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:1.02rem}
+details.session>div{margin-top:18px}
+.section-title{border-bottom:2px solid var(--yellow);padding-bottom:8px;margin:34px 0 18px}
+.save-state{font-family:Arial,Helvetica,sans-serif;font-size:.9rem;color:var(--muted)}
+.save-state.dirty{color:var(--yellow2)}
+footer.site{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.92rem}
+#printArea{display:none}
+@media print{
+  body{background:#fff;color:#000}
+  header.site,footer.site,.hero,#app{display:none !important}
+  #printArea{display:block;color:#000;font-family:Georgia,serif;padding:20px}
+  #printArea h1,#printArea h2,#printArea h3{font-family:Arial,sans-serif;color:#000}
+  #printArea .p-field{margin:0 0 14px;white-space:pre-wrap}
+  #printArea .p-label{font-family:Arial,sans-serif;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#/dashboard">Dossiê <span>de Formação</span></a>
+    <nav class="main" id="mainNav" aria-label="Navegação principal">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/plano" data-route="plano">Plano de Estudos</a>
+      <a href="#/biblioteca" data-route="biblioteca">Biblioteca</a>
+      <a href="#/fichas" data-route="fichas">Fichas</a>
+    </nav>
+    <div class="userbox" id="userBox"></div>
+  </div>
+</header>
+<div class="wrap hero">
+  <div class="kicker">Biblioteca e Plano de Leitura</div>
+  <h1>Dossiê de Formação</h1>
+  <p class="motto">“Compreender antes de opinar. Questionar antes de concordar. Estudar para transformar.”</p>
+  <div class="objective">
+    <p><strong>O que é:</strong> um plano de leitura de seis meses — Mês 1 a Mês 6 — com 13 livros de formação política e intelectual, do liberalismo clássico ao pensamento brasileiro, mais leituras complementares e literatura para acompanhar.</p>
+    <p><strong>Objetivo:</strong> compreender diferentes correntes de pensamento, interpretar a realidade brasileira e formar posições próprias e fundamentadas. Formação antes de posicionamento: aqui não há militância nem propaganda, e sim estudo, comparação e crítica.</p>
+    <p><strong>Como funciona:</strong> leia na sequência do plano, registre seu progresso em cada livro e preencha as fichas de estudo com suas anotações, concordâncias, discordâncias e dúvidas. Cada pessoa cria sua conta e mantém progresso e fichas privados, acessíveis de qualquer aparelho.</p>
+  </div>
+</div>
+<main class="wrap" id="app" aria-live="polite"></main>
+<div id="printArea"></div>
+<footer class="site">
+  <div class="wrap">Plano de leitura em seis meses · Mês 1 a Mês 6 · Suas fichas e seu progresso são individuais e privados.</div>
+</footer>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+"use strict";
+/* Estrutura compartilhada do plano. Para atualizar livros, objetivos ou
+   orientações, edite esta lista e publique o index.html atualizado no
+   GitHub. Isso não apaga nem altera progresso ou fichas de ninguém. */
+const MONTHS = [
+  {month:1, title:"Fundamentos: Estado, liberdade e legitimidade", objective:"Entender a visão liberal sobre direitos individuais e limites do Estado, e a ideia de soberania popular e vontade geral.", question:"O que torna uma lei legítima: proteger direitos individuais, expressar a vontade coletiva ou atender a algum outro critério?"},
+  {month:2, title:"Socialismo, comunismo e crítica ao capitalismo", objective:"Compreender a crítica marxista ao capitalismo e uma crítica contemporânea, comparando diagnóstico e soluções propostas.", question:"O capitalismo consegue corrigir suas próprias contradições, como a desigualdade e a concentração de poder econômico, ou esses problemas exigem uma transformação estrutural do sistema?"},
+  {month:3, title:"Liberalismo e limites do poder", objective:"Estudar a liberdade de expressão, a autonomia individual, o princípio do dano e a crítica ao planejamento centralizado e à concentração de poder.", question:"Como evitar que o Estado concentre poder excessivo sem ignorar problemas que exigem ação coletiva?"},
+  {month:4, title:"Conservadorismo, tradição e democracia", objective:"Compreender o conservadorismo clássico, a prudência diante de mudanças radicais e a relação entre democracia, igualdade, liberdade e sociedade civil.", question:"Como uma democracia pode preservar a liberdade das minorias e, ao mesmo tempo, respeitar a vontade da maioria?"},
+  {month:5, title:"Formação política e instituições brasileiras", objective:"Compreender como a formação histórica do Brasil influencia as instituições de hoje: sociedade, elites, desigualdade e construção da cidadania.", question:"Quanto dos problemas políticos brasileiros decorre das regras e instituições atuais, e quanto pode ser explicado pela formação histórica do país?"},
+  {month:6, title:"Desenvolvimento, economia e síntese", objective:"Compreender como instituições, liberdade econômica e oportunidades sociais influenciam o desenvolvimento — e fechar com uma síntese dos seis meses.", question:"O que mais contribui para o desenvolvimento: liberdade econômica, qualidade das instituições, oportunidades sociais ou uma combinação desses fatores? Que evidências sustentam cada resposta?"}
+];
+const BOOKS = [
+ {id:"a-lei", month:1, title:"A Lei", author:"Frédéric Bastiat",
+  presentation:"Obra curta e direta em que Bastiat defende que vida, liberdade e propriedade são direitos naturais, anteriores à lei, e que a lei legítima é a organização coletiva da legítima defesa. Quando a lei tira de uns para dar a outros, ela se perverte em espoliação legal.",
+  objective:"Fixar os conceitos de direitos naturais, propriedade, espoliação e os limites da lei — a base para comparar com todas as leituras seguintes.",
+  themes:["Direitos naturais","Liberdade individual","Propriedade","Espoliação legal","Papel e limites do Estado"],
+  guidance:"Leia devagar, anotando cada conceito com suas palavras. Ao final, aplique os argumentos a um caso brasileiro concreto e registre onde concorda e onde discorda.",
+  goal:"Concluir a obra no Mês 1, em sessões de 30 a 45 minutos, com uma ficha completa."},
+ {id:"do-contrato-social", month:1, title:"Do Contrato Social", author:"Jean-Jacques Rousseau",
+  presentation:"Clássico sobre soberania popular e legitimidade política: o pacto pelo qual um povo se constitui e a ideia de vontade geral como fundamento das leis.",
+  objective:"Compreender soberania popular, vontade geral e legitimidade política — e confrontar essa visão com a defesa dos direitos individuais de Bastiat.",
+  themes:["Soberania popular","Vontade geral","Legitimidade política","Pacto social","Liberdade e obediência às leis"],
+  guidance:"Concentre-se nos livros I e II. Tente distinguir a vontade geral da simples vontade da maioria e da soma de interesses individuais, anotando exemplos de cada uma.",
+  goal:"Ler nas semanas 3 e 4 do Mês 1, em sessões de 8 a 12 páginas, relendo os trechos mais difíceis."},
+ {id:"manifesto-comunista", month:2, title:"Manifesto Comunista", author:"Karl Marx e Friedrich Engels",
+  presentation:"Texto fundador do marxismo: a história como luta de classes, a crítica ao capitalismo e à burguesia, e a proposta de superação da propriedade privada dos meios de produção.",
+  objective:"Compreender a crítica marxista nos próprios termos dos autores, antes de concordar ou discordar, e compará-la com Bastiat.",
+  themes:["Luta de classes","Materialismo histórico","Capitalismo e burguesia","Propriedade privada","Revolução"],
+  guidance:"Registre os conceitos fundamentais e, em cada sessão, anote um ponto de concordância, um de discordância e o melhor contra-argumento que conseguir formular.",
+  goal:"Concluir na primeira metade do Mês 2, com uma ficha e uma síntese comparativa com A Lei."},
+ {id:"realismo-capitalista", month:2, title:"Realismo Capitalista", author:"Mark Fisher",
+  presentation:"Ensaio contemporâneo sobre como o capitalismo se apresenta como a única realidade possível, afetando cultura, trabalho, educação e saúde mental.",
+  objective:"Entender uma crítica atual ao capitalismo e perceber como ela difere da crítica clássica de Marx e Engels.",
+  themes:["Capitalismo contemporâneo","Cultura e ideologia","Trabalho e burocracia","Saúde mental e sociedade","Alternativas políticas"],
+  guidance:"Relacione cada capítulo a situações do seu trabalho e da vida no Brasil. Anote quais afirmações são evidência e quais são interpretação do autor.",
+  goal:"Concluir na segunda metade do Mês 2, fechando o mês com a comparação entre as três leituras até aqui."},
+ {id:"sobre-a-liberdade", month:3, title:"Sobre a Liberdade", author:"John Stuart Mill",
+  presentation:"Clássico liberal sobre os limites do poder da sociedade sobre o indivíduo: o princípio do dano, a liberdade de pensamento e expressão e a importância da individualidade.",
+  objective:"Compreender quando a intervenção estatal e social é legítima — e quando vira tirania da maioria.",
+  themes:["Princípio do dano","Liberdade de expressão","Individualidade","Tirania da maioria","Limites do Estado"],
+  guidance:"Teste o princípio do dano em situações práticas atuais: redes sociais, saúde pública, educação. Registre os casos em que o princípio fica difícil de aplicar.",
+  goal:"Concluir no Mês 3, com ficha completa e pelo menos três situações práticas analisadas."},
+ {id:"o-caminho-da-servidao", month:3, title:"O Caminho da Servidão", author:"Friedrich Hayek",
+  presentation:"Crítica liberal ao planejamento econômico centralizado: Hayek argumenta que concentrar decisões econômicas no Estado concentra também poder político e ameaça a liberdade individual.",
+  objective:"Conhecer a crítica liberal ao planejamento centralizado e à concentração de poder, comparando-a com os limites do poder discutidos por Mill.",
+  themes:["Planejamento econômico","Liberdade individual","Estado de Direito","Concentração de poder","Crítica ao totalitarismo"],
+  guidance:"Concentre-se nos argumentos sobre planejamento, liberdade individual, Estado de Direito e poder político. Separe a crítica aos regimes totalitários da crítica a políticas sociais específicas: não são automaticamente a mesma coisa.",
+  goal:"Ler nas semanas 3 e 4 do Mês 3, em sessões de 12 a 18 páginas; se a edição for extensa, conclua os capítulos selecionados e retome o restante depois."},
+ {id:"reflexoes-revolucao-franca", month:4, title:"Reflexões sobre a Revolução na França", author:"Edmund Burke",
+  presentation:"Obra fundadora do conservadorismo moderno: defesa da tradição, das instituições e da reforma gradual contra a reconstrução abstrata e abrupta da sociedade.",
+  objective:"Compreender o pensamento conservador por dentro e compará-lo com Mill e com as ideias revolucionárias criticadas por Burke.",
+  themes:["Tradição e instituições","Reforma versus revolução","Prudência política","Natureza humana","Ordem social"],
+  guidance:"É uma leitura mais densa: avance por trechos, resumindo cada argumento em uma frase. Compare explicitamente com Mill na ficha.",
+  goal:"Avançar de forma consistente durante o Mês 4, em sessões regulares, registrando conceitos e comparações."},
+ {id:"democracia-na-america", month:4, title:"A Democracia na América", author:"Alexis de Tocqueville",
+  presentation:"Análise clássica da democracia norte-americana: igualdade de condições, associações civis, descentralização, liberdade de imprensa e os riscos do despotismo suave.",
+  objective:"Entender como instituições e costumes sustentam — ou enfraquecem — uma democracia.",
+  themes:["Igualdade de condições","Associações civis","Federalismo e descentralização","Tirania da maioria","Despotismo suave"],
+  guidance:"Leitura selecionada: escolha capítulos sobre a tirania da maioria, associações civis, costumes democráticos e centralização administrativa. Não tente ler os dois volumes integralmente neste mês.",
+  goal:"Ler os capítulos selecionados nas semanas 3 e 4 do Mês 4, em sessões de 8 a 12 páginas, mais uma síntese semanal."},
+ {id:"raizes-do-brasil", month:5, title:"Raízes do Brasil", author:"Sérgio Buarque de Holanda",
+  presentation:"Interpretação clássica da formação brasileira: a herança ibérica, o homem cordial, o patrimonialismo e a dificuldade de separar o público do privado.",
+  objective:"Investigar aspectos da formação institucional e cultural do Brasil e dialogar com Tocqueville sobre sociedade e Estado.",
+  themes:["Herança ibérica","Homem cordial","Patrimonialismo","Público e privado","Formação do Estado brasileiro"],
+  guidance:"Anote exemplos atuais que confirmem ou tensionem cada conceito. Cuidado para não transformar interpretação histórica em estereótipo.",
+  goal:"Concluir no Mês 5, com uma análise comparativa com A Democracia na América."},
+ {id:"a-elite-do-atraso", month:5, title:"A Elite do Atraso", author:"Jessé Souza",
+  presentation:"Interpretação da formação das classes e das elites brasileiras: Jessé Souza relaciona escravidão, desigualdade e reprodução de privilégios, criticando leituras tradicionais do país como as de patrimonialismo e cordialidade.",
+  objective:"Compreender como a escravidão e a formação histórica das classes ajudam a explicar a desigualdade, a concentração de poder e a influência das elites sobre as instituições e o debate político.",
+  themes:["Escravidão e desigualdade","Formação das elites","Privilégios e poder","Crítica ao patrimonialismo","Instituições brasileiras"],
+  guidance:"Identifique a tese central e os argumentos que ligam escravidão, desigualdade e poder político. Diferencie evidências de interpretações e registre contrapontos, sem aceitar as conclusões sem exame crítico.",
+  goal:"Ler na semana 3 do Mês 5, em sessões de 15 a 20 páginas com anotações; ao concluir, produza uma síntese de uma página com a explicação do autor e dois pontos convincentes ou questionáveis."},
+ {id:"cidadania-no-brasil", month:5, title:"Cidadania no Brasil: O Longo Caminho", author:"José Murilo de Carvalho",
+  presentation:"História da construção da cidadania no Brasil: direitos civis, políticos e sociais conquistados em ordem e ritmo próprios, com avanços e retrocessos.",
+  objective:"Compreender como a cidadania brasileira foi construída historicamente e o que isso explica sobre o país hoje.",
+  themes:["Direitos civis, políticos e sociais","Cidadania e Estado","História política brasileira","Participação e representação"],
+  guidance:"Monte uma linha do tempo dos direitos na ficha. Relacione cada etapa a debates atuais sobre democracia no Brasil.",
+  goal:"Ler na semana 4 do Mês 5, em sessões de 12 a 18 páginas, com linha do tempo registrada na ficha; se necessário, use uma quinta semana."},
+ {id:"por-que-as-nacoes-fracassam", month:6, title:"Por Que as Nações Fracassam", author:"Daron Acemoglu e James Robinson",
+  presentation:"Tese de que instituições políticas e econômicas inclusivas geram prosperidade, enquanto instituições extrativistas concentram poder e renda e travam o desenvolvimento.",
+  objective:"Estudar a relação entre instituições, desenvolvimento e prosperidade, fechando o plano com uma síntese dos seis meses.",
+  themes:["Instituições inclusivas e extrativistas","Desenvolvimento econômico","Poder político e prosperidade","História comparada"],
+  guidance:"Para cada caso histórico, anote a evidência apresentada e uma explicação alternativa possível. Ao final, revise as fichas anteriores e monte seu mapa de ideias.",
+  goal:"Ler nas semanas 1 e 2 do Mês 6, em sessões de 15 a 20 páginas; se exigir mais tempo, reserve três semanas."},
+ {id:"desenvolvimento-como-liberdade", month:6, title:"Desenvolvimento como Liberdade", author:"Amartya Sen",
+  presentation:"Amartya Sen propõe entender o desenvolvimento para além do crescimento do PIB: como expansão das liberdades, oportunidades e capacidades reais das pessoas.",
+  objective:"Entender desenvolvimento incluindo liberdades, oportunidades e capacidades, e como Sen relaciona mercado, políticas públicas e liberdade.",
+  themes:["Desenvolvimento e liberdade","Capacidades e oportunidades","Pobreza","Participação política","Mercado e políticas públicas"],
+  guidance:"Concentre-se na introdução, no conceito de desenvolvimento como expansão das liberdades e nos capítulos sobre pobreza, oportunidades econômicas e participação política.",
+  goal:"Leitura orientada nas semanas 3 e 4 do Mês 6, em sessões de 10 a 15 páginas, registrando como Sen relaciona mercado, políticas públicas e liberdade."},
+ {id:"capitalismo-e-liberdade", month:6, complementary:true, title:"Capitalismo e Liberdade", author:"Milton Friedman",
+  presentation:"Leitura complementar do Mês 6: defesa liberal da liberdade econômica e de um papel mais restrito para o governo, em leitura seletiva.",
+  objective:"Conhecer uma defesa liberal da liberdade econômica e compará-la com Sen e com as críticas de Marx e Fisher.",
+  themes:["Liberdade econômica e política","Papel do governo","Educação","Distribuição de renda"],
+  guidance:"Selecione os capítulos sobre a relação entre liberdade econômica e política, o papel do governo, educação e distribuição de renda. Deixe para depois se o mês estiver cheio.",
+  goal:"Leitura complementar e seletiva, em sessões de 8 a 12 páginas, sem obrigação de terminar no sexto mês. Não conta no progresso principal dos 13 livros."}
+];
+
+/* Leituras complementares e literatura: fora da trilha principal e fora
+   do progresso dos 13 livros. São apenas indicação de leitura. */
+const EXTRAS = [
+ {id:"o-livro-da-politica", tag:"Complementar", title:"O Livro da Política", author:"Vários autores",
+  presentation:"Panorama ilustrado de pensadores, teorias e acontecimentos políticos, com cronologias, diagramas e glossário (Globo Livros, 352 páginas). Um mapa para consultar ao longo dos seis meses: leia de 5 a 10 páginas à noite, em paralelo ao livro principal."},
+ {id:"o-principe", tag:"Complementar", title:"O Príncipe", author:"Nicolau Maquiavel",
+  presentation:"Clássico sobre conquista, manutenção e exercício do poder: liderança, estabilidade política, decisões difíceis e a relação entre moral e ação política. Encaixa no segundo mês, sem pressa, relacionando os argumentos ao contexto histórico de Maquiavel."},
+ {id:"a-arte-da-guerra", tag:"Complementar", title:"A Arte da Guerra", author:"Sun Tzu",
+  presentation:"Estratégia, informação, preparação, adaptação e avaliação de adversários. Ajuda a pensar negociação e decisão — sem interpretar toda disputa política como guerra. Deixe para o terceiro ou quarto mês, de preferência em edição comentada."},
+ {id:"a-revolucao-dos-bichos", tag:"Literatura", title:"A Revolução dos Bichos", author:"George Orwell",
+  presentation:"Fábula curta sobre como movimentos que prometem emancipação podem desenvolver novas hierarquias e formas de dominação. Ótimo para pensar poder e propaganda."},
+ {id:"1984", tag:"Literatura", title:"1984", author:"George Orwell",
+  presentation:"Distopia sobre vigilância, manipulação da linguagem, propaganda e concentração de poder. Leia como distopia, não como descrição literal de toda sociedade contemporânea."},
+ {id:"quarto-de-despejo", tag:"Literatura", title:"Quarto de Despejo", author:"Carolina Maria de Jesus",
+  presentation:"Diário que aproxima o leitor da experiência cotidiana da pobreza, da fome e da desigualdade na cidade brasileira, confrontando abstrações com a realidade vivida."},
+ {id:"os-miseraveis", tag:"Literatura", title:"Os Miseráveis", author:"Victor Hugo",
+  presentation:"Romance longo, para ler sem pressa, sobre lei, punição, pobreza, responsabilidade individual e transformação social."},
+ {id:"vidas-secas", tag:"Literatura", title:"Vidas Secas", author:"Graciliano Ramos",
+  presentation:"Narrativa sobre uma família que enfrenta seca, precariedade e exclusão no Brasil, para pensar desenvolvimento regional e os limites das oportunidades individuais."}
+];
+const MAIN_BOOKS = BOOKS.filter(function(b){return !b.complementary;});
+const STATUS = {nao_iniciado:"Não iniciado", em_andamento:"Em andamento", concluido:"Concluído", pausado:"Pausado"};
+
+const cfg = window.DOSSIE_CONFIG || {};
+const CONFIGURED = cfg.SUPABASE_URL && cfg.SUPABASE_ANON_KEY &&
+  !String(cfg.SUPABASE_URL).includes("COLE_AQUI") &&
+  !String(cfg.SUPABASE_ANON_KEY).includes("COLE_AQUI");
+let sb = null;
+if (CONFIGURED && window.supabase) sb = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_ANON_KEY);
+
+const state = { user:null, profile:null, progress:{}, fichas:[], loading:true };
+const app = document.getElementById("app");
+const userBox = document.getElementById("userBox");
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function bookById(id){return BOOKS.find(function(b){return b.id===id;});}
+function monthInfo(m){return MONTHS.find(function(x){return x.month===m;});}
+function prog(bookId){return state.progress[bookId] || {book_id:bookId,status:"nao_iniciado",progress_percent:0};}
+function statusBadge(st){
+  const cls = st==="concluido" ? "badge done" : (st==="nao_iniciado" ? "badge gray" : "badge");
+  return '<span class="'+cls+'">'+esc(STATUS[st]||STATUS.nao_iniciado)+'</span>';
+}
+function fmtDate(d){ if(!d) return "—"; const p=String(d).slice(0,10).split("-");
+  return p.length===3 ? p[2]+"/"+p[1]+"/"+p[0] : esc(d); }
+function friendlyError(err){
+  const m = (err && err.message) ? err.message : String(err||"Erro desconhecido.");
+  if(/Invalid login credentials/i.test(m)) return "E-mail ou senha incorretos. Confira e tente de novo.";
+  if(/Email not confirmed/i.test(m)) return "Seu e-mail ainda não foi confirmado. Abra a mensagem de confirmação que enviamos e clique no link.";
+  if(/User already registered/i.test(m)) return "Este e-mail já tem conta. Use a aba Entrar.";
+  if(/Password should be at least/i.test(m)) return "A senha precisa ter pelo menos 6 caracteres.";
+  if(/rate limit|too many/i.test(m)) return "Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente de novo.";
+  if(/Failed to fetch|NetworkError/i.test(m)) return "Sem conexão com o servidor. Verifique sua internet e tente de novo.";
+  return m;
+}
+
+/* ---------- capas reais (Open Library / Google Books), com cache ---------- */
+/* Capas conferidas na Open Library em 17/12/2026: a busca por título em
+   português não indexa a maioria dessas obras, então os IDs abaixo são
+   fixos por livro (edições brasileiras quando existem: Manifesto Comunista
+   Boitempo e Realismo Capitalista Autonomia Literária; nos demais, edição
+   original estrangeira). Cidadania no Brasil e A Elite do Atraso não têm capa na Open Library
+   e seguem para a busca no Google Books / fallback tipográfico + capa manual.
+   IDs novos conferidos com requisição real em 17/12/2026 (imagem JPEG). */
+const KNOWN_COVERS = {
+  "a-lei": "https://covers.openlibrary.org/b/id/8819903-L.jpg",
+  "manifesto-comunista": "https://covers.openlibrary.org/b/id/10326792-L.jpg",
+  "realismo-capitalista": "https://covers.openlibrary.org/b/id/10508186-L.jpg",
+  "reflexoes-revolucao-franca": "https://covers.openlibrary.org/b/id/7141859-L.jpg",
+  "democracia-na-america": "https://covers.openlibrary.org/b/id/13281409-L.jpg",
+  "por-que-as-nacoes-fracassam": "https://covers.openlibrary.org/b/id/7253519-L.jpg",
+  "do-contrato-social": "https://covers.openlibrary.org/b/id/111360-L.jpg",
+  "sobre-a-liberdade": "https://covers.openlibrary.org/b/id/13736988-L.jpg",
+  "o-caminho-da-servidao": "https://covers.openlibrary.org/b/id/6991871-L.jpg",
+  "raizes-do-brasil": "https://covers.openlibrary.org/b/id/15131487-L.jpg",
+  "desenvolvimento-como-liberdade": "https://covers.openlibrary.org/b/id/120233-L.jpg",
+  "capitalismo-e-liberdade": "https://covers.openlibrary.org/b/id/140808-L.jpg",
+  "o-livro-da-politica": "https://covers.openlibrary.org/b/id/10544845-L.jpg",
+  "o-principe": "https://covers.openlibrary.org/b/id/15142439-L.jpg",
+  "a-arte-da-guerra": "https://covers.openlibrary.org/b/id/15111161-L.jpg",
+  "a-revolucao-dos-bichos": "https://covers.openlibrary.org/b/id/15200524-L.jpg",
+  "1984": "https://covers.openlibrary.org/b/id/9267242-L.jpg",
+  "quarto-de-despejo": "https://covers.openlibrary.org/b/id/15203400-L.jpg",
+  "os-miseraveis": "https://covers.openlibrary.org/b/id/12951309-L.jpg",
+  "vidas-secas": "https://covers.openlibrary.org/b/id/12369687-L.jpg"
+};
+const coverCache = {};
+function coverHtml(book){
+  const manual = prog(book.id).cover_url;
+  const url = manual || KNOWN_COVERS[book.id] || coverCache[book.id] || localStorage.getItem("dossie_cover_"+book.id) || "";
+  if(url) return '<div class="cover"><img alt="Capa de '+esc(book.title)+'" src="'+esc(url)+'" loading="lazy" data-cover-book="'+esc(book.id)+'"></div>';
+  return '<div class="cover" data-cover-slot="'+esc(book.id)+'"><div class="cover-fallback"><div class="t">'+esc(book.title)+'</div><div class="a">'+esc(book.author)+'</div><div class="small muted">'+(book.month?('Mês '+book.month):esc(book.tag||'Complementar'))+'</div></div></div>';
+}
+async function fetchCover(book){
+  if(prog(book.id).cover_url || KNOWN_COVERS[book.id] || coverCache[book.id]) return;
+  const cached = localStorage.getItem("dossie_cover_"+book.id);
+  if(cached){ coverCache[book.id]=cached; paintCovers(book); return; }
+  let url = "";
+  try{
+    const q = "https://openlibrary.org/search.json?limit=5&title="+encodeURIComponent(book.title)+"&author="+encodeURIComponent(book.author.split(" e ")[0]);
+    const r = await fetch(q); const j = await r.json();
+    const doc = (j.docs||[]).find(function(d){return d.cover_i;});
+    if(doc) url = "https://covers.openlibrary.org/b/id/"+doc.cover_i+"-L.jpg";
+  }catch(e){/* tenta a próxima fonte */}
+  if(!url){
+    try{
+      const q2 = "https://www.googleapis.com/books/v1/volumes?maxResults=5&q="+encodeURIComponent('intitle:"'+book.title.split(":")[0]+'" inauthor:"'+book.author.split(" e ")[0]+'"');
+      const r2 = await fetch(q2); const j2 = await r2.json();
+      const item = (j2.items||[]).find(function(i){return i.volumeInfo && i.volumeInfo.imageLinks;});
+      if(item) url = String(item.volumeInfo.imageLinks.thumbnail||item.volumeInfo.imageLinks.smallThumbnail||"").replace("http://","https://");
+    }catch(e){/* fica o fallback tipográfico */}
+  }
+  if(url){ coverCache[book.id]=url; try{localStorage.setItem("dossie_cover_"+book.id,url);}catch(e){} paintCovers(book); }
+}
+function paintCovers(book){
+  const url = prog(book.id).cover_url || coverCache[book.id];
+  if(!url) return;
+  document.querySelectorAll('[data-cover-slot="'+book.id+'"]').forEach(function(slot){
+    slot.innerHTML = '<img alt="Capa de '+esc(book.title)+'" src="'+esc(url)+'" loading="lazy">';
+  });
+}
+function loadCovers(){ BOOKS.concat(EXTRAS).forEach(function(b){ fetchCover(b); }); }
+
+/* ---------- dados do usuário ---------- */
+async function loadUserData(){
+  state.progress = {}; state.fichas = []; state.profile = null;
+  if(!sb || !state.user) return;
+  const uid = state.user.id;
+  const results = await Promise.all([
+    sb.from("book_progress").select("*").eq("user_id",uid),
+    sb.from("fichas").select("*").eq("user_id",uid).order("created_at",{ascending:false}),
+    sb.from("profiles").select("*").eq("id",uid).maybeSingle()
+  ]);
+  if(results[0].error) throw results[0].error;
+  if(results[1].error) throw results[1].error;
+  (results[0].data||[]).forEach(function(r){ state.progress[r.book_id]=r; });
+  state.fichas = results[1].data || [];
+  state.profile = results[2].data || null;
+  if(!state.profile){
+    const up = await sb.from("profiles").upsert({id:uid,email:state.user.email,display_name:(state.user.user_metadata&&state.user.user_metadata.display_name)||""}).select().maybeSingle();
+    if(!up.error) state.profile = up.data;
+  }
+}
+function renderUserBox(){
+  if(!CONFIGURED){ userBox.innerHTML = '<span>Configuração pendente</span>'; return; }
+  if(state.user){
+    const name = (state.profile && state.profile.display_name) || (state.user.user_metadata && state.user.user_metadata.display_name) || state.user.email;
+    userBox.innerHTML = '<span>'+esc(name)+'</span><button class="btn ghost small" id="logoutBtn" type="button">Sair</button>';
+    document.getElementById("logoutBtn").addEventListener("click", async function(){
+      await sb.auth.signOut(); state.user=null; state.progress={}; state.fichas=[]; state.profile=null;
+      renderUserBox(); location.hash = "#/plano"; route();
+    });
+  } else {
+    userBox.innerHTML = '<a class="btn small" href="#/entrar">Entrar / Criar conta</a>';
+  }
+}
+function setupNotice(){
+  if(CONFIGURED) return "";
+  return '<div class="notice"><h2>Falta conectar o banco de dados</h2>'+
+    '<p>Este site ainda está com os valores de exemplo no arquivo <strong>config.js</strong>, por isso login, progresso e fichas estão desativados — nada aqui é simulado.</p>'+
+    '<p>Quem administra o projeto: crie o projeto gratuito no Supabase, rode o arquivo <strong>supabase-schema.sql</strong> e cole a Project URL e a chave publishable/anon no <strong>config.js</strong>. O passo a passo está no README.</p>'+
+    '<p class="muted">Enquanto isso, o Plano de Estudos e a Biblioteca podem ser consultados normalmente.</p></div>';
+}
+function loginRequired(what){
+  return setupNotice() + '<div class="card plain"><h2>'+esc(what)+'</h2>'+
+    '<p>Para acompanhar seu progresso e salvar suas fichas, entre na sua conta. Cada pessoa tem seus próprios registros, privados.</p>'+
+    (CONFIGURED ? '<p><a class="btn" href="#/entrar">Entrar / Criar conta</a></p>' : '')+
+    '<p class="muted">Sem conta, você ainda pode consultar o <a href="#/plano">Plano de Estudos</a> e a <a href="#/biblioteca">Biblioteca</a>.</p></div>';
+}
+function bookCard(book){
+  const p = prog(book.id); const pct = p.status==="concluido" ? 100 : (p.progress_percent||0);
+  return '<article class="card book-card">'+coverHtml(book)+
+    '<div><span class="badge">Mês '+book.month+'</span> '+(book.complementary?'<span class="badge gray">Complementar</span> ':'')+statusBadge(p.status)+'</div>'+
+    '<div class="book-title">'+esc(book.title)+'</div>'+
+    '<div class="book-author">'+esc(book.author)+'</div>'+
+    '<div class="bar" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+pct+'%"></i></div>'+
+    '<div class="small muted">'+pct+'% lido</div>'+
+    '<div class="spacer"></div><a class="btn ghost small" href="#/livro/'+esc(book.id)+'">Abrir livro</a></article>';
+}
+
+/* ---------- Dashboard ---------- */
+function viewDashboard(){
+  if(!state.user){ app.innerHTML = loginRequired("Seu dashboard de leitura"); return; }
+  const total = MAIN_BOOKS.length;
+  const concluded = MAIN_BOOKS.filter(function(b){return prog(b.id).status==="concluido";}).length;
+  const inProgress = MAIN_BOOKS.filter(function(b){return prog(b.id).status==="em_andamento";});
+  const overall = Math.round(MAIN_BOOKS.reduce(function(sum,b){
+    const p=prog(b.id); return sum + (p.status==="concluido"?100:(p.progress_percent||0));
+  },0)/total);
+  let currentMonth = 6;
+  for(let m=1;m<=6;m++){
+    const books = MAIN_BOOKS.filter(function(b){return b.month===m;});
+    if(!books.every(function(b){return prog(b.id).status==="concluido";})){ currentMonth=m; break; }
+    if(m===6) currentMonth=6;
+  }
+  const allDone = concluded===total;
+  const next = MAIN_BOOKS.filter(function(b){return prog(b.id).status!=="concluido" && prog(b.id).status!=="em_andamento";}).slice(0,3);
+  const mi = monthInfo(currentMonth);
+  app.innerHTML =
+    '<h2>Dashboard</h2><p class="muted">Seu progresso real, calculado das suas leituras e fichas. Começa do zero e anda no seu ritmo.</p>'+
+    '<div class="grid stats">'+
+      '<div class="card"><div class="stat-num">'+overall+'%</div><div class="stat-label">Progresso geral do plano</div><div class="bar"><i style="width:'+overall+'%"></i></div></div>'+
+      '<div class="card"><div class="stat-num">'+(allDone?"Concluído":"Mês "+currentMonth)+'</div><div class="stat-label">Etapa atual'+(allDone?"":" — "+esc(mi.title))+'</div></div>'+
+      '<div class="card"><div class="stat-num">'+concluded+' de '+total+'</div><div class="stat-label">Livros concluídos (de 13 da trilha principal)</div></div>'+
+      '<div class="card"><div class="stat-num">'+state.fichas.length+'</div><div class="stat-label">Fichas de estudo criadas</div></div>'+
+    '</div>'+
+    '<h3 class="section-title">Livros em andamento</h3>'+
+    (inProgress.length ? '<div class="grid books">'+inProgress.map(bookCard).join("")+'</div>'
+      : '<p class="muted">Nenhum livro em andamento ainda. Comece pelo Mês 1, no Plano de Estudos.</p>')+
+    '<h3 class="section-title">Próximas leituras</h3>'+
+    (next.length ? '<div class="grid books">'+next.map(bookCard).join("")+'</div>'
+      : '<p class="muted">Nada na fila: todas as leituras foram concluídas ou estão em andamento.</p>')+
+    '<h3 class="section-title">Acesso rápido</h3><div class="row">'+
+      '<a class="btn" href="#/plano">Plano de Estudos</a>'+
+      '<a class="btn ghost" href="#/biblioteca">Biblioteca</a>'+
+      '<a class="btn ghost" href="#/fichas">Minhas Fichas</a></div>';
+  loadCovers();
+}
+
+/* ---------- Leituras complementares e literatura ---------- */
+function extraCard(book){
+  return '<article class="card book-card">'+coverHtml(book)+
+    '<div><span class="badge gray">'+esc(book.tag)+'</span></div>'+
+    '<div class="book-title">'+esc(book.title)+'</div>'+
+    '<div class="book-author">'+esc(book.author)+'</div>'+
+    '<p class="small">'+esc(book.presentation)+'</p></article>';
+}
+function extrasHtml(){
+  return '<h3 class="section-title">Leituras complementares</h3>'+
+    '<p class="muted">Fora da trilha principal e fora do progresso dos 13 livros: para consultar, alternar e ampliar a imaginação, no seu ritmo.</p>'+
+    '<div class="grid books">'+EXTRAS.filter(function(b){return b.tag==="Complementar";}).map(extraCard).join("")+'</div>'+
+    '<h3 class="section-title">Literatura e romances para ampliar a imaginação</h3>'+
+    '<p class="muted">Aqui não precisa de ficha nem de meta: é leitura para antes de dormir, para desacelerar curtindo uma boa história reflexiva. Escolha um romance por vez, no seu ritmo, e deixe os dilemas humanos, a desigualdade e o poder aparecerem pela narrativa.</p>'+
+    '<div class="grid books">'+EXTRAS.filter(function(b){return b.tag==="Literatura";}).map(extraCard).join("")+'</div>';
+}
+
+/* ---------- Plano de Estudos ---------- */
+function monthStatus(m){
+  const books = MAIN_BOOKS.filter(function(b){return b.month===m;});
+  if(books.every(function(b){return prog(b.id).status==="concluido";})) return "concluido";
+  if(books.some(function(b){return ["em_andamento","concluido","pausado"].includes(prog(b.id).status);})) return "em_andamento";
+  return "nao_iniciado";
+}
+function viewPlano(){
+  app.innerHTML = setupNotice()+
+    '<h2>Plano de Estudos</h2><p class="muted">Seis etapas, na ordem pensada para a formação. Sem pressa de calendário: cada mês é uma etapa, no seu ritmo.</p>'+
+    '<div class="grid months">'+MONTHS.map(function(mi){
+      const books = BOOKS.filter(function(b){return b.month===mi.month;});
+      return '<section class="card"><div class="row"><span class="badge">Mês '+mi.month+'</span>'+statusBadge(monthStatus(mi.month))+'</div>'+
+        '<h3 style="margin-top:12px">'+esc(mi.title)+'</h3><p>'+esc(mi.objective)+'</p>'+
+        books.map(function(b){
+          const p=prog(b.id); const pct=p.status==="concluido"?100:(p.progress_percent||0);
+          return '<div style="border-top:1px solid var(--line);padding:14px 0">'+
+            '<div class="book-title"><a href="#/livro/'+esc(b.id)+'" style="color:var(--white)">'+esc(b.title)+'</a></div>'+
+            '<div class="book-author">'+esc(b.author)+'</div><p class="small" style="margin-top:8px">'+esc(b.presentation)+'</p>'+
+            '<p class="small"><strong>Objetivo da leitura:</strong> '+esc(b.objective)+'</p>'+
+            '<p class="small"><strong>Como estudar:</strong> '+esc(b.guidance)+'</p>'+
+            '<p class="small"><strong>Meta:</strong> '+esc(b.goal)+'</p>'+
+            '<div class="bar"><i style="width:'+pct+'%"></i></div><div class="small muted">'+pct+'% · '+esc(STATUS[p.status]||STATUS.nao_iniciado)+'</div></div>';
+        }).join("")+
+        (mi.question?'<p class="small" style="border-top:1px solid var(--line);padding-top:14px"><strong>Pergunta de fechamento do mês:</strong> '+esc(mi.question)+'</p>':'')+
+        '</section>';
+    }).join("")+'</div>'+extrasHtml();
+  loadCovers();
+}
+
+/* ---------- Biblioteca ---------- */
+function viewBiblioteca(){
+  const authors = Array.from(new Set(BOOKS.map(function(b){return b.author;}))).sort();
+  app.innerHTML = setupNotice()+
+    '<h2>Biblioteca</h2><p class="muted">Os 13 livros da trilha principal, mais a leitura complementar do Mês 6, com suas capas. Clique em um livro para ver a página dele e registrar seu progresso.</p>'+
+    '<div class="filters">'+
+      '<div class="field"><label for="fMonth">Mês de estudo</label><select id="fMonth"><option value="">Todos os meses</option>'+
+        MONTHS.map(function(m){return '<option value="'+m.month+'">Mês '+m.month+' — '+esc(m.title)+'</option>';}).join("")+'</select></div>'+
+      '<div class="field"><label for="fStatus">Status de leitura</label><select id="fStatus"><option value="">Todos os status</option>'+
+        Object.keys(STATUS).map(function(k){return '<option value="'+k+'">'+STATUS[k]+'</option>';}).join("")+'</select></div>'+
+      '<div class="field"><label for="fAuthor">Autor</label><select id="fAuthor"><option value="">Todos os autores</option>'+
+        authors.map(function(a){return '<option value="'+esc(a)+'">'+esc(a)+'</option>';}).join("")+'</select></div>'+
+      '<div class="field"><label for="fSort">Ordenar por</label><select id="fSort">'+
+        '<option value="mes">Mês de estudo</option><option value="autor">Autor</option><option value="status">Status</option><option value="titulo">Título</option></select></div>'+
+    '</div><div id="bookGrid"></div>'+extrasHtml();
+  function render(){
+    const m=document.getElementById("fMonth").value, s=document.getElementById("fStatus").value,
+          a=document.getElementById("fAuthor").value, sort=document.getElementById("fSort").value;
+    let list = BOOKS.filter(function(b){
+      return (!m || b.month===Number(m)) && (!s || prog(b.id).status===s) && (!a || b.author===a);
+    });
+    list.sort(function(x,y){
+      if(sort==="autor") return x.author.localeCompare(y.author,"pt-BR") || x.month-y.month;
+      if(sort==="titulo") return x.title.localeCompare(y.title,"pt-BR");
+      if(sort==="status") return String(prog(x.id).status).localeCompare(String(prog(y.id).status)) || x.month-y.month;
+      return x.month-y.month;
+    });
+    document.getElementById("bookGrid").innerHTML = list.length
+      ? '<div class="grid books">'+list.map(bookCard).join("")+'</div>'
+      : '<p class="muted">Nenhum livro com esses filtros.</p>';
+    loadCovers();
+  }
+  ["fMonth","fStatus","fAuthor","fSort"].forEach(function(id){
+    document.getElementById(id).addEventListener("change",render);
+  });
+  render();
+}
+
+/* ---------- Página do livro ---------- */
+function viewLivro(id){
+  const book = bookById(id);
+  if(!book){ app.innerHTML='<div class="error">Livro não encontrado.</div><p><a href="#/biblioteca">Voltar à Biblioteca</a></p>'; return; }
+  const p = prog(book.id); const mi = monthInfo(book.month);
+  const myFichas = state.fichas.filter(function(f){return f.book_id===book.id;});
+  let progressForm = "";
+  if(state.user){
+    progressForm =
+    '<h3 class="section-title">Meu progresso</h3><div id="bookMsg"></div>'+
+    '<form id="progressForm"><div class="form-grid">'+
+      '<div class="field"><label for="pStatus">Status</label><select id="pStatus">'+
+        Object.keys(STATUS).map(function(k){return '<option value="'+k+'"'+(p.status===k?" selected":"")+'>'+STATUS[k]+'</option>';}).join("")+'</select></div>'+
+      '<div class="field"><label for="pPercent">Progresso (%)</label><input type="number" id="pPercent" min="0" max="100" value="'+(p.progress_percent||0)+'"></div>'+
+      '<div class="field"><label for="pCurrent">Página atual</label><input type="number" id="pCurrent" min="0" value="'+(p.current_page==null?"":p.current_page)+'" placeholder="Ex.: 85"></div>'+
+      '<div class="field"><label for="pTotal">Total de páginas da sua edição</label><input type="number" id="pTotal" min="1" value="'+(p.total_pages==null?"":p.total_pages)+'" placeholder="Confira na sua edição"></div>'+
+      '<div class="field"><label for="pStart">Data de início</label><input type="date" id="pStart" value="'+esc(p.start_date||"")+'"></div>'+
+      '<div class="field"><label for="pFinish">Data de conclusão</label><input type="date" id="pFinish" value="'+esc(p.finish_date||"")+'"></div>'+
+    '</div>'+
+    '<div class="field"><label for="pCover">Capa manual (opcional): cole o endereço de uma imagem</label>'+
+      '<input type="url" id="pCover" value="'+esc(p.cover_url||"")+'" placeholder="https://... (vale só para você)"></div>'+
+    '<div class="row"><button class="btn" type="submit" id="saveProgressBtn">Salvar progresso</button>'+
+      '<span class="save-state" id="progressState"></span></div></form>';
+  } else {
+    progressForm = '<h3 class="section-title">Meu progresso</h3>'+loginRequired("Registre sua leitura");
+  }
+  app.innerHTML = setupNotice()+
+    '<p><a href="#/biblioteca">← Biblioteca</a> · <a href="#/plano">Plano de Estudos</a></p>'+
+    '<div class="book-layout"><div>'+coverHtml(book)+
+      '<p class="small muted" style="margin-top:10px">Capa buscada automaticamente na Open Library / Google Books. Se não aparecer a capa certa, entre na sua conta e cole um endereço de imagem no campo de capa manual.</p></div>'+
+    '<div><div class="row"><span class="badge">Mês '+book.month+' — '+esc(mi.title)+'</span>'+(book.complementary?'<span class="badge gray">Complementar</span>':'')+statusBadge(p.status)+'</div>'+
+      '<h2 style="font-size:2rem;margin-top:14px">'+esc(book.title)+'</h2>'+
+      '<p class="book-author" style="font-size:1.1rem">'+esc(book.author)+'</p>'+
+      '<h3>Apresentação da obra</h3><p>'+esc(book.presentation)+'</p>'+
+      '<h3>Objetivo da leitura</h3><p>'+esc(book.objective)+'</p>'+
+      '<h3>Principais temas</h3><ul class="themes">'+book.themes.map(function(t){return '<li>'+esc(t)+'</li>';}).join("")+'</ul>'+
+      '<h3>Orientações de leitura</h3><p>'+esc(book.guidance)+'</p>'+
+      '<h3>Meta de leitura</h3><p>'+esc(book.goal)+'</p>'+
+      progressForm+
+      '<h3 class="section-title">Fichas de estudo deste livro</h3>'+
+      (state.user
+        ? (myFichas.length
+            ? myFichas.map(function(f){return '<div class="card plain" style="margin-bottom:12px"><div class="row"><strong>Ficha de '+esc(book.title)+'</strong><span class="spacer"></span><span class="small muted">Criada em '+fmtDate(f.created_at)+'</span></div><p class="small muted">Início: '+fmtDate(f.start_date)+' · Conclusão: '+fmtDate(f.finish_date)+'</p><a class="btn ghost small" href="#/ficha/'+esc(f.id)+'">Abrir ficha</a></div>';}).join("")
+            : '<p class="muted">Você ainda não tem ficha para este livro.</p>')
+          + '<p><button class="btn" type="button" id="newFichaBtn">Criar nova ficha</button></p><div id="fichaMsg"></div>'
+        : '<p class="muted">Entre na sua conta para criar e salvar suas fichas.</p>')+
+    '</div></div>';
+  loadCovers();
+  const form = document.getElementById("progressForm");
+  if(form){
+    const syncPercent = function(){
+      const cur=Number(document.getElementById("pCurrent").value), tot=Number(document.getElementById("pTotal").value);
+      if(cur>0 && tot>0) document.getElementById("pPercent").value = Math.min(100,Math.round(cur/tot*100));
+    };
+    document.getElementById("pCurrent").addEventListener("change",syncPercent);
+    document.getElementById("pTotal").addEventListener("change",syncPercent);
+    document.getElementById("pStatus").addEventListener("change",function(e){
+      if(e.target.value==="concluido"){ document.getElementById("pPercent").value=100;
+        if(!document.getElementById("pFinish").value) document.getElementById("pFinish").value=new Date().toISOString().slice(0,10); }
+      if(e.target.value==="em_andamento" && !document.getElementById("pStart").value)
+        document.getElementById("pStart").value=new Date().toISOString().slice(0,10);
+    });
+    form.addEventListener("submit", async function(e){
+      e.preventDefault();
+      const btn=document.getElementById("saveProgressBtn"); btn.disabled=true;
+      const msg=document.getElementById("bookMsg"); msg.innerHTML="";
+      const num=function(id){const v=document.getElementById(id).value; return v===""?null:Number(v);};
+      const row={user_id:state.user.id, book_id:book.id,
+        status:document.getElementById("pStatus").value,
+        progress_percent:Math.max(0,Math.min(100,Number(document.getElementById("pPercent").value)||0)),
+        current_page:num("pCurrent"), total_pages:num("pTotal"),
+        start_date:document.getElementById("pStart").value||null,
+        finish_date:document.getElementById("pFinish").value||null,
+        cover_url:document.getElementById("pCover").value.trim()||null};
+      const res = await sb.from("book_progress").upsert(row,{onConflict:"user_id,book_id"}).select().single();
+      btn.disabled=false;
+      if(res.error){ msg.innerHTML='<div class="error">Não foi possível salvar: '+esc(friendlyError(res.error))+'</div>'; return; }
+      state.progress[book.id]=res.data;
+      document.getElementById("progressState").textContent="Salvo ✓ Dashboard, Plano e Biblioteca já refletem este progresso.";
+      viewLivro(book.id);
+      const st=document.getElementById("progressState");
+      if(st) st.textContent="Salvo ✓ Dashboard, Plano e Biblioteca já refletem este progresso.";
+    });
+  }
+  const nf = document.getElementById("newFichaBtn");
+  if(nf) nf.addEventListener("click", async function(){
+    nf.disabled=true;
+    const res = await sb.from("fichas").insert({user_id:state.user.id,book_id:book.id}).select().single();
+    if(res.error){ nf.disabled=false;
+      document.getElementById("fichaMsg").innerHTML='<div class="error">Não foi possível criar a ficha: '+esc(friendlyError(res.error))+'</div>'; return; }
+    state.fichas.unshift(res.data);
+    location.hash = "#/ficha/"+res.data.id;
+  });
+}
+
+/* ---------- Fichas ---------- */
+const SESSION_FIELDS = [
+  {group:"Análise do conteúdo", fields:[
+    ["ideia_central","Qual é a ideia central do trecho?"],
+    ["com_minhas_palavras","Como explicaria essa ideia com minhas próprias palavras?"],
+    ["conceitos","Quais são os principais conceitos apresentados?"],
+    ["argumentos","Quais argumentos o autor utiliza?"],
+    ["exemplos","Quais exemplos ajudam a compreender o conteúdo?"]]},
+  {group:"Análise crítica", fields:[
+    ["concordo_discordo","Concordo ou discordo do argumento? Por quê?"],
+    ["pontos_fortes","Quais são os pontos fortes da argumentação?"],
+    ["limitacoes","Existem limitações ou possíveis contradições?"],
+    ["relacao_brasil","Como essa ideia pode ser relacionada à realidade brasileira?"]]},
+  {group:"Reflexão pessoal", fields:[
+    ["o_que_aprendi","O que aprendi com essa leitura?"],
+    ["duvidas","Quais dúvidas surgiram?"],
+    ["pesquisar_melhor","O que preciso pesquisar melhor?"],
+    ["principal_conclusao","Qual é a principal conclusão que tiro desse trecho?"]]}
+];
+const SINTESE_FIELDS = [
+  ["sintese_resumo","Resumo geral da obra"],
+  ["sintese_aprendizados","Principais aprendizados"],
+  ["sintese_mudanca_visao","Ideias que mudaram ou ampliaram minha visão"],
+  ["sintese_avaliacao_critica","Minha avaliação crítica do livro"]
+];
+function viewFichas(){
+  if(!state.user){ app.innerHTML = loginRequired("Suas fichas de estudo"); return; }
+  app.innerHTML =
+    '<h2>Minhas Fichas</h2><p class="muted">Seu caderno digital de estudos. Você pode ter várias fichas para o mesmo livro, cada uma com várias sessões de leitura.</p>'+
+    '<div class="card plain" style="margin-bottom:22px"><h3>Criar nova ficha</h3>'+
+    '<div class="row"><div class="field" style="flex:1;min-width:240px;margin:0"><label for="newFichaBook">Livro</label><select id="newFichaBook">'+
+      BOOKS.map(function(b){return '<option value="'+esc(b.id)+'">Mês '+b.month+' — '+esc(b.title)+' ('+esc(b.author)+')</option>';}).join("")+
+    '</select></div><button class="btn" type="button" id="createFichaBtn">Criar ficha</button></div><div id="fichasMsg"></div></div>'+
+    (state.fichas.length
+      ? state.fichas.map(function(f){
+          const b=bookById(f.book_id)||{title:f.book_id,author:"",month:"—"};
+          return '<div class="card" style="margin-bottom:14px"><div class="row"><span class="badge">Mês '+b.month+'</span>'+
+            '<strong>'+esc(b.title)+'</strong><span class="muted">'+esc(b.author)+'</span><span class="spacer"></span>'+
+            '<span class="small muted">Criada em '+fmtDate(f.created_at)+'</span></div>'+
+            '<p class="small muted" style="margin-top:8px">Início: '+fmtDate(f.start_date)+' · Conclusão: '+fmtDate(f.finish_date)+'</p>'+
+            '<a class="btn ghost small" href="#/ficha/'+esc(f.id)+'">Abrir e editar</a></div>';
+        }).join("")
+      : '<p class="muted">Você ainda não criou nenhuma ficha. Escolha um livro acima e comece a primeira.</p>');
+  document.getElementById("createFichaBtn").addEventListener("click", async function(){
+    const btn=this; btn.disabled=true;
+    const bookId=document.getElementById("newFichaBook").value;
+    const res=await sb.from("fichas").insert({user_id:state.user.id,book_id:bookId}).select().single();
+    if(res.error){ btn.disabled=false;
+      document.getElementById("fichasMsg").innerHTML='<div class="error">Não foi possível criar: '+esc(friendlyError(res.error))+'</div>'; return; }
+    state.fichas.unshift(res.data);
+    location.hash="#/ficha/"+res.data.id;
+  });
+}
+
+let editorSessions = [];   // sessões da ficha aberta (objetos editáveis)
+let editorFicha = null;
+function sessionHtml(s, idx){
+  const title = "Sessão "+(idx+1)+(s.session_date ? " — "+fmtDate(s.session_date) : "")+(s.chapter ? " · "+s.chapter : "");
+  let h = '<details class="session" data-session-idx="'+idx+'"'+(idx===editorSessions.length-1?" open":"")+'>'+
+    '<summary>'+esc(title)+'</summary><div>'+
+    '<div class="form-grid">'+
+      '<div class="field"><label>Data da sessão</label><input type="date" data-sf="session_date" value="'+esc(s.session_date||"")+'"></div>'+
+      '<div class="field"><label>Capítulo ou trecho estudado</label><input type="text" data-sf="chapter" value="'+esc(s.chapter||"")+'" placeholder="Ex.: Capítulo 2"></div>'+
+      '<div class="field"><label>Páginas lidas</label><input type="text" data-sf="pages_read" value="'+esc(s.pages_read||"")+'" placeholder="Ex.: 10–35"></div>'+
+    '</div>';
+  SESSION_FIELDS.forEach(function(g){
+    h += '<h4 class="section-title" style="margin-top:22px">'+esc(g.group)+'</h4>';
+    g.fields.forEach(function(f){
+      h += '<div class="field"><label>'+esc(f[1])+'</label><textarea data-sf="'+f[0]+'">'+esc(s[f[0]]||"")+'</textarea></div>';
+    });
+  });
+  h += '<div class="row"><button class="btn danger small" type="button" data-delete-session="'+idx+'">Excluir esta sessão</button></div>'+
+    '</div></details>';
+  return h;
+}
+function collectEditor(){
+  const ficha = Object.assign({}, editorFicha);
+  ficha.start_date = document.getElementById("fStart").value || null;
+  ficha.finish_date = document.getElementById("fFinish").value || null;
+  SINTESE_FIELDS.forEach(function(f){ ficha[f[0]] = document.getElementById("f_"+f[0]).value; });
+  document.querySelectorAll("[data-session-idx]").forEach(function(box){
+    const idx = Number(box.getAttribute("data-session-idx"));
+    box.querySelectorAll("[data-sf]").forEach(function(input){
+      editorSessions[idx][input.getAttribute("data-sf")] = input.value;
+    });
+  });
+  return ficha;
+}
+async function viewFicha(id){
+  if(!state.user){ app.innerHTML = loginRequired("Sua ficha de estudo"); return; }
+  app.innerHTML = '<p class="muted">Carregando ficha…</p>';
+  const fr = await sb.from("fichas").select("*").eq("id",id).eq("user_id",state.user.id).maybeSingle();
+  if(fr.error || !fr.data){
+    app.innerHTML = '<div class="error">Ficha não encontrada (ou ela pertence a outra pessoa).</div><p><a href="#/fichas">Voltar às minhas fichas</a></p>';
+    return;
+  }
+  editorFicha = fr.data;
+  const sr = await sb.from("ficha_sessions").select("*").eq("ficha_id",id).eq("user_id",state.user.id)
+    .order("session_date",{ascending:true,nullsFirst:false}).order("created_at",{ascending:true});
+  if(sr.error){ app.innerHTML='<div class="error">Não foi possível carregar as sessões: '+esc(friendlyError(sr.error))+'</div>'; return; }
+  editorSessions = sr.data || [];
+  const book = bookById(editorFicha.book_id) || {title:editorFicha.book_id,author:"",month:"—"};
+  app.innerHTML =
+    '<p><a href="#/fichas">← Minhas Fichas</a> · <a href="#/livro/'+esc(book.id||"")+'">Página do livro</a></p>'+
+    '<h2>Ficha de estudo</h2><div id="fichaMsg"></div>'+
+    '<section class="card"><h3>Identificação</h3><div class="form-grid">'+
+      '<div class="field"><label>Livro</label><input type="text" value="'+esc(book.title)+'" disabled></div>'+
+      '<div class="field"><label>Autor</label><input type="text" value="'+esc(book.author)+'" disabled></div>'+
+      '<div class="field"><label>Mês do plano de estudos</label><input type="text" value="Mês '+esc(book.month)+'" disabled></div>'+
+      '<div class="field"><label for="fStart">Data de início</label><input type="date" id="fStart" value="'+esc(editorFicha.start_date||"")+'"></div>'+
+      '<div class="field"><label for="fFinish">Data de conclusão</label><input type="date" id="fFinish" value="'+esc(editorFicha.finish_date||"")+'"></div>'+
+    '</div></section>'+
+    '<h3 class="section-title">Registro da leitura — sessões</h3><div id="sessionsBox">'+
+      (editorSessions.length ? editorSessions.map(sessionHtml).join("")
+        : '<p class="muted">Nenhuma sessão ainda. Adicione a primeira sessão de leitura abaixo.</p>')+
+    '</div><p><button class="btn ghost" type="button" id="addSessionBtn">+ Adicionar sessão de leitura</button></p>'+
+    '<h3 class="section-title">Síntese final</h3><section class="card plain">'+
+      SINTESE_FIELDS.map(function(f){
+        return '<div class="field"><label for="f_'+f[0]+'">'+esc(f[1])+'</label><textarea class="big" id="f_'+f[0]+'">'+esc(editorFicha[f[0]]||"")+'</textarea></div>';
+      }).join("")+'</section>'+
+    '<div class="row" style="margin-top:24px;position:sticky;bottom:0;background:var(--bg);padding:14px 0;border-top:1px solid var(--line)">'+
+      '<button class="btn" type="button" id="saveFichaBtn">Salvar ficha</button>'+
+      '<button class="btn ghost" type="button" id="printFichaBtn">Imprimir / Exportar PDF</button>'+
+      '<span class="save-state" id="fichaState">Tudo salvo.</span><span class="spacer"></span>'+
+      '<button class="btn danger small" type="button" id="deleteFichaBtn">Excluir ficha</button></div>';
+
+  const markDirty = function(){
+    const st=document.getElementById("fichaState");
+    if(st){ st.textContent="Alterações não salvas — clique em Salvar ficha."; st.classList.add("dirty"); }
+  };
+  app.querySelectorAll("input,textarea").forEach(function(el){ el.addEventListener("input",markDirty); });
+
+  function bindSessionButtons(){
+    document.querySelectorAll("[data-delete-session]").forEach(function(btn){
+      btn.addEventListener("click", async function(){
+        const idx=Number(btn.getAttribute("data-delete-session"));
+        if(!confirm("Excluir esta sessão de leitura? Essa ação não pode ser desfeita.")) return;
+        collectEditor();
+        const s=editorSessions[idx];
+        if(s.id){
+          const del=await sb.from("ficha_sessions").delete().eq("id",s.id).eq("user_id",state.user.id);
+          if(del.error){ alert("Não foi possível excluir: "+friendlyError(del.error)); return; }
+        }
+        editorSessions.splice(idx,1);
+        rerenderSessions(); markDirty();
+      });
+    });
+  }
+  function rerenderSessions(){
+    const box=document.getElementById("sessionsBox");
+    box.innerHTML = editorSessions.length ? editorSessions.map(sessionHtml).join("")
+      : '<p class="muted">Nenhuma sessão ainda. Adicione a primeira sessão de leitura abaixo.</p>';
+    box.querySelectorAll("input,textarea").forEach(function(el){ el.addEventListener("input",markDirty); });
+    bindSessionButtons();
+  }
+  bindSessionButtons();
+
+  document.getElementById("addSessionBtn").addEventListener("click", function(){
+    collectEditor();
+    const blank={session_date:new Date().toISOString().slice(0,10),chapter:"",pages_read:""};
+    SESSION_FIELDS.forEach(function(g){ g.fields.forEach(function(f){ blank[f[0]]=""; }); });
+    editorSessions.push(blank);
+    rerenderSessions(); markDirty();
+    const boxes=document.querySelectorAll("[data-session-idx]");
+    if(boxes.length) boxes[boxes.length-1].scrollIntoView({behavior:"smooth",block:"start"});
+  });
+
+  document.getElementById("saveFichaBtn").addEventListener("click", async function(){
+    const btn=this; btn.disabled=true;
+    const msg=document.getElementById("fichaMsg"); msg.innerHTML="";
+    const ficha=collectEditor();
+    try{
+      const up=await sb.from("fichas").update({
+        start_date:ficha.start_date, finish_date:ficha.finish_date,
+        sintese_resumo:ficha.sintese_resumo, sintese_aprendizados:ficha.sintese_aprendizados,
+        sintese_mudanca_visao:ficha.sintese_mudanca_visao, sintese_avaliacao_critica:ficha.sintese_avaliacao_critica
+      }).eq("id",editorFicha.id).eq("user_id",state.user.id).select().single();
+      if(up.error) throw up.error;
+      editorFicha=up.data;
+      for(let i=0;i<editorSessions.length;i++){
+        const s=editorSessions[i];
+        const row={user_id:state.user.id, ficha_id:editorFicha.id,
+          session_date:s.session_date||null, chapter:s.chapter||"", pages_read:s.pages_read||""};
+        SESSION_FIELDS.forEach(function(g){ g.fields.forEach(function(f){ row[f[0]]=s[f[0]]||""; }); });
+        if(s.id){
+          const r=await sb.from("ficha_sessions").update(row).eq("id",s.id).eq("user_id",state.user.id).select().single();
+          if(r.error) throw r.error;
+          editorSessions[i]=r.data;
+        } else {
+          const r=await sb.from("ficha_sessions").insert(row).select().single();
+          if(r.error) throw r.error;
+          editorSessions[i]=r.data;
+        }
+      }
+      const idx=state.fichas.findIndex(function(f){return f.id===editorFicha.id;});
+      if(idx>=0) state.fichas[idx]=editorFicha;
+      const st=document.getElementById("fichaState");
+      st.textContent="Salvo ✓ às "+new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})+". Pode sair e voltar depois.";
+      st.classList.remove("dirty");
+      msg.innerHTML='<div class="success">Ficha salva com sucesso.</div>';
+    }catch(err){
+      msg.innerHTML='<div class="error">Não foi possível salvar: '+esc(friendlyError(err))+'</div>';
+    }
+    btn.disabled=false;
+  });
+
+  document.getElementById("deleteFichaBtn").addEventListener("click", async function(){
+    if(!confirm("Excluir esta ficha inteira, com todas as sessões? Essa ação não pode ser desfeita.")) return;
+    const del=await sb.from("fichas").delete().eq("id",editorFicha.id).eq("user_id",state.user.id);
+    if(del.error){ alert("Não foi possível excluir: "+friendlyError(del.error)); return; }
+    state.fichas=state.fichas.filter(function(f){return f.id!==editorFicha.id;});
+    location.hash="#/fichas";
+  });
+
+  document.getElementById("printFichaBtn").addEventListener("click", function(){
+    const ficha=collectEditor();
+    let h='<h1>Dossiê de Formação — Ficha de estudo</h1>'+
+      '<p><strong>Livro:</strong> '+esc(book.title)+'<br><strong>Autor:</strong> '+esc(book.author)+
+      '<br><strong>Mês do plano:</strong> Mês '+esc(book.month)+
+      '<br><strong>Início:</strong> '+fmtDate(ficha.start_date)+' · <strong>Conclusão:</strong> '+fmtDate(ficha.finish_date)+'</p>';
+    editorSessions.forEach(function(s,i){
+      h+='<h2>Sessão '+(i+1)+(s.session_date?' — '+fmtDate(s.session_date):'')+'</h2>'+
+        '<div class="p-field"><span class="p-label">Capítulo ou trecho: </span>'+esc(s.chapter||"—")+
+        '<br><span class="p-label">Páginas lidas: </span>'+esc(s.pages_read||"—")+'</div>';
+      SESSION_FIELDS.forEach(function(g){
+        h+='<h3>'+esc(g.group)+'</h3>';
+        g.fields.forEach(function(f){
+          h+='<div class="p-field"><div class="p-label">'+esc(f[1])+'</div>'+esc(s[f[0]]||"—")+'</div>';
+        });
+      });
+    });
+    h+='<h2>Síntese final</h2>';
+    SINTESE_FIELDS.forEach(function(f){
+      h+='<div class="p-field"><div class="p-label">'+esc(f[1])+'</div>'+esc(ficha[f[0]]||"—")+'</div>';
+    });
+    document.getElementById("printArea").innerHTML=h;
+    window.print();
+  });
+}
+
+/* ---------- Entrar / Criar conta ---------- */
+function viewEntrar(){
+  if(!CONFIGURED){ app.innerHTML = setupNotice()+'<p><a href="#/plano">Ver o Plano de Estudos</a></p>'; return; }
+  if(state.user){
+    app.innerHTML='<div class="card plain auth-box"><h2>Você já está conectado</h2><p class="muted">'+esc(state.user.email)+'</p><p><a class="btn" href="#/dashboard">Ir ao Dashboard</a></p></div>';
+    return;
+  }
+  app.innerHTML =
+    '<div class="auth-box"><h2>Sua conta</h2>'+
+    '<p class="muted">O plano e a biblioteca são os mesmos para todo mundo. Seu progresso e suas fichas são só seus.</p>'+
+    '<div class="tabs"><button type="button" id="tabLogin" class="active">Entrar</button>'+
+    '<button type="button" id="tabSignup">Criar conta</button></div>'+
+    '<div id="authMsg"></div>'+
+    '<form id="loginForm" class="card plain">'+
+      '<div class="field"><label for="loginEmail">E-mail</label><input type="email" id="loginEmail" required autocomplete="email"></div>'+
+      '<div class="field"><label for="loginPassword">Senha</label><input type="password" id="loginPassword" required autocomplete="current-password"></div>'+
+      '<button class="btn" type="submit" style="width:100%">Entrar</button>'+
+      '<p class="small" style="margin-top:14px"><a href="#" id="resetLink">Esqueci minha senha</a></p></form>'+
+    '<form id="signupForm" class="card plain" style="display:none">'+
+      '<div class="field"><label for="signupName">Seu nome</label><input type="text" id="signupName" autocomplete="name" placeholder="Como quer ser chamado"></div>'+
+      '<div class="field"><label for="signupEmail">E-mail</label><input type="email" id="signupEmail" required autocomplete="email"></div>'+
+      '<div class="field"><label for="signupPassword">Senha (mínimo 6 caracteres)</label><input type="password" id="signupPassword" required minlength="6" autocomplete="new-password"></div>'+
+      '<button class="btn" type="submit" style="width:100%">Criar minha conta</button></form></div>';
+  const msg=function(html){document.getElementById("authMsg").innerHTML=html;};
+  const show=function(login){
+    document.getElementById("loginForm").style.display=login?"":"none";
+    document.getElementById("signupForm").style.display=login?"none":"";
+    document.getElementById("tabLogin").classList.toggle("active",login);
+    document.getElementById("tabSignup").classList.toggle("active",!login);
+    msg("");
+  };
+  document.getElementById("tabLogin").addEventListener("click",function(){show(true);});
+  document.getElementById("tabSignup").addEventListener("click",function(){show(false);});
+  document.getElementById("loginForm").addEventListener("submit", async function(e){
+    e.preventDefault(); msg("");
+    const res=await sb.auth.signInWithPassword({
+      email:document.getElementById("loginEmail").value.trim(),
+      password:document.getElementById("loginPassword").value});
+    if(res.error){ msg('<div class="error">'+esc(friendlyError(res.error))+'</div>'); return; }
+    state.user=res.data.user;
+    try{ await loadUserData(); }catch(err){ msg('<div class="error">'+esc(friendlyError(err))+'</div>'); return; }
+    renderUserBox(); location.hash="#/dashboard"; route();
+  });
+  document.getElementById("signupForm").addEventListener("submit", async function(e){
+    e.preventDefault(); msg("");
+    const name=document.getElementById("signupName").value.trim();
+    const res=await sb.auth.signUp({
+      email:document.getElementById("signupEmail").value.trim(),
+      password:document.getElementById("signupPassword").value,
+      options:{data:{display_name:name}, emailRedirectTo:location.origin+location.pathname}});
+    if(res.error){ msg('<div class="error">'+esc(friendlyError(res.error))+'</div>'); return; }
+    if(res.data.session && res.data.user){
+      state.user=res.data.user;
+      try{ await loadUserData(); }catch(err){ /* perfil é criado no próximo login */ }
+      renderUserBox(); location.hash="#/dashboard"; route();
+    } else {
+      msg('<div class="success">Conta criada! Enviamos um e-mail de confirmação — clique no link dele e depois entre aqui com seu e-mail e senha.</div>');
+      show(true);
+    }
+  });
+  document.getElementById("resetLink").addEventListener("click", async function(e){
+    e.preventDefault();
+    const email=document.getElementById("loginEmail").value.trim();
+    if(!email){ msg('<div class="error">Digite seu e-mail no campo acima e clique de novo em “Esqueci minha senha”.</div>'); return; }
+    const res=await sb.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});
+    if(res.error){ msg('<div class="error">'+esc(friendlyError(res.error))+'</div>'); return; }
+    msg('<div class="success">Se este e-mail tiver conta, você receberá um link para redefinir a senha.</div>');
+  });
+}
+
+function viewNovaSenha(){
+  app.innerHTML='<div class="auth-box"><h2>Definir nova senha</h2><div id="authMsg"></div>'+
+    '<form id="newPasswordForm" class="card plain">'+
+    '<div class="field"><label for="newPassword">Nova senha (mínimo 6 caracteres)</label>'+
+    '<input type="password" id="newPassword" required minlength="6" autocomplete="new-password"></div>'+
+    '<button class="btn" type="submit" style="width:100%">Salvar nova senha</button></form></div>';
+  document.getElementById("newPasswordForm").addEventListener("submit", async function(e){
+    e.preventDefault();
+    const res=await sb.auth.updateUser({password:document.getElementById("newPassword").value});
+    const msg=document.getElementById("authMsg");
+    if(res.error){ msg.innerHTML='<div class="error">'+esc(friendlyError(res.error))+'</div>'; return; }
+    msg.innerHTML='<div class="success">Senha alterada. Você já está conectado.</div>';
+    setTimeout(function(){ location.hash="#/dashboard"; route(); },1200);
+  });
+}
+
+/* ---------- Roteamento ---------- */
+function route(){
+  const hash = location.hash || "#/dashboard";
+  if(hash.includes("access_token=")){ app.innerHTML='<p class="muted">Confirmando seu acesso…</p>'; return; }
+  const parts = hash.replace(/^#\//,"").split("/");
+  const page = parts[0] || "dashboard";
+  document.querySelectorAll("#mainNav a").forEach(function(a){
+    a.classList.toggle("active", a.getAttribute("data-route")===page ||
+      (page==="livro" && a.getAttribute("data-route")==="biblioteca") ||
+      (page==="ficha" && a.getAttribute("data-route")==="fichas"));
+  });
+  window.scrollTo(0,0);
+  if(page==="plano") viewPlano();
+  else if(page==="biblioteca") viewBiblioteca();
+  else if(page==="livro") viewLivro(parts[1]);
+  else if(page==="fichas") viewFichas();
+  else if(page==="ficha") viewFicha(parts[1]);
+  else if(page==="entrar") viewEntrar();
+  else viewDashboard();
+}
+window.addEventListener("hashchange",route);
+
+(async function init(){
+  app.innerHTML='<p class="muted">Carregando…</p>';
+  if(sb){
+    try{
+      const res=await sb.auth.getSession();
+      state.user=(res.data && res.data.session) ? res.data.session.user : null;
+      if(state.user) await loadUserData();
+    }catch(err){
+      app.innerHTML='<div class="error">Não foi possível conectar ao banco de dados: '+esc(friendlyError(err))+
+        '</div><p class="muted">Confira os valores no config.js e se o supabase-schema.sql já foi executado.</p>';
+      renderUserBox();
+      return;
+    }
+    sb.auth.onAuthStateChange(function(event,session){
+      if(event==="PASSWORD_RECOVERY"){ state.user=session?session.user:null; renderUserBox(); viewNovaSenha(); return; }
+      const newUser=session?session.user:null;
+      if((newUser&&newUser.id)!==(state.user&&state.user.id)){
+        state.user=newUser;
+        if(newUser){ loadUserData().then(function(){renderUserBox();route();}); }
+        else { state.progress={}; state.fichas=[]; state.profile=null; renderUserBox(); }
+      }
+    });
+  }
+  renderUserBox();
+  route();
+})();
+</script>
+</body>
+</html>
