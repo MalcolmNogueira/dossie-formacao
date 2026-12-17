@@ -8,5 +8,6 @@
 // NUNCA use aqui a chave "service_role" (secret): ela ignora a segurança
 // e jamais deve ir para o GitHub ou para qualquer site público.
 window.DOSSIE_CONFIG = {
-  SUPABASE_URL: https://nvxzikohkscopkygqauq.supabase.co",
-  SUPABASE_ANON_KEY: sb_publishable_xL6uHRn2nlOUlc5KSQyZ-g_bTCnsPGa
+  SUPABASE_URL: "https://nvxzikohkscopkygqauq.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_xL6uHRn2nlOUlc5KSQyZ-g_bTCnsPGa"
+};
